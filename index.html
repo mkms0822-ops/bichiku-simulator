@@ -190,6 +190,12 @@ html:not(.light) .ic-sun{display:none} html.light .ic-moon{display:none}
 .help h4{margin:0 0 6px;font-size:calc((15px) * var(--k))}
 .help a.tel{display:inline-block;margin:3px 6px 3px 0;padding:6px 12px;border-radius:99px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:calc((14px) * var(--k))}
 .help a.tel.g{background:#2b3b55}
+.goods{background:rgba(90,169,255,.08);border:1px solid rgba(90,169,255,.4);border-radius:14px;padding:12px 14px;margin:12px 0 14px;font-size:calc((14px) * var(--k))}
+.goods h4{margin:0 0 6px;font-size:calc((15px) * var(--k))}
+.goods p{margin:0 0 10px;line-height:1.6}
+.goods p small{display:block;color:var(--tx2);font-size:calc((12px) * var(--k))}
+.goods-btn{display:inline-block;padding:8px 16px;border-radius:99px;background:#5aa9ff;color:#fff;text-decoration:none;font-weight:800;font-size:calc((14px) * var(--k))}
+.goods-btn:hover{filter:brightness(1.1)}
 .disc{font-size:calc((12px) * var(--k));color:var(--tx2);margin-top:14px;line-height:1.6}
 /* BGM設定 */
 .log.snd{max-height:90vh;padding:14px 16px}
@@ -503,6 +509,11 @@ body.op-lock{overflow:hidden}
         <h3 style="margin:6px 0 4px">あなたの家族に必要だった「1週間分」の備え</h3>
         <p class="note" style="margin:0 0 4px" id="rNeedLead"></p>
         <table class="need" id="rNeed"></table>
+        <div class="goods">
+          <h4>🛒 防災グッズリンク集</h4>
+          <p>足りない防災グッズをそろえましょう。<small>(Amazonの特集・商品ページが新しいタブで開きます。)</small></p>
+          <a class="goods-btn" href="https://bousai0111.info/quiz.html?v=1795784088792#goods" target="_blank" rel="noopener">防災グッズリンク集を見る ↗</a>
+        </div>
         <h3 style="margin:6px 0 6px">困ったこと</h3>
         <ul class="pts badpts" id="rBad"></ul>
         <h3 style="margin:6px 0 6px">覚えておきたいポイント</h3>
